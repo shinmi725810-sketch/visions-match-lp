@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://visions.goodwillhunting.co.jp/sitemap.xml

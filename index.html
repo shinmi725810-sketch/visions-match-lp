@@ -12,6 +12,44 @@
 
     <!-- Canonical -->
     <link rel="canonical" href="https://visions.goodwillhunting.co.jp/" />
+    <!-- 構造化データ（LLMO: 運営会社とサービスの紐付け） -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://goodwillhunting.co.jp/#org",
+      "name": "株式会社Good Will Hunting",
+      "alternateName": ["Good Will Hunting Inc."],
+      "url": "https://goodwillhunting.co.jp/",
+      "email": "visions@goodwillhunting.co.jp",
+      "telephone": "+81-70-8540-8353",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "203-0052",
+        "addressRegion": "東京都",
+        "addressLocality": "東久留米市",
+        "streetAddress": "幸町3丁目7-20",
+        "addressCountry": "JP"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://visions.goodwillhunting.co.jp/#service",
+      "name": "VISIONS オンラインパーソナルトレーニング",
+      "alternateName": ["VISIONS オンラインパーソナル", "VISIONS"],
+      "serviceType": "オンラインパーソナルトレーニング",
+      "description": "予約から決済までLINEで完結するオンラインパーソナルトレーニング。1回30分・Zoomでマンツーマン。セッションのたびにトレーナーを選べる（指名料0円）。食事サポート付きプランあり、入会金0円、体験無料。",
+      "url": "https://visions.goodwillhunting.co.jp/",
+      "provider": { "@id": "https://goodwillhunting.co.jp/#org" },
+      "areaServed": { "@type": "Country", "name": "日本" },
+      "availableChannel": { "@type": "ServiceChannel", "serviceUrl": "https://lin.ee/Q5ynBlo" },
+      "sameAs": ["https://www.instagram.com/visionsonline07/"]
+    }
+  ]
+}
+    </script>
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="favicon.png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -3936,6 +3974,13 @@
             style="color: #fff; text-decoration: underline"
             >特定商取引法に基づく表記</a
           >
+        </p>
+        <p style="margin-top: 10px; font-size: 0.85em">
+          <a href="column/" style="color: #fff; text-decoration: underline">コラム</a>　
+          <a href="https://www.instagram.com/visionsonline07/" style="color: #fff; text-decoration: underline">Instagram</a>
+        </p>
+        <p style="margin-top: 6px; font-size: 0.85em">
+          運営：<a href="https://goodwillhunting.co.jp/" style="color: #fff; text-decoration: underline">株式会社Good Will Hunting</a>（東京都東久留米市）
         </p>
         <p class="f-copy">
           © <span id="fy">2026</span> VISIONS. All rights reserved.
