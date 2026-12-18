@@ -21,7 +21,9 @@
       "@type": "Organization",
       "@id": "https://goodwillhunting.co.jp/#org",
       "name": "株式会社Good Will Hunting",
-      "alternateName": ["Good Will Hunting Inc."],
+      "alternateName": [
+        "Good Will Hunting Inc."
+      ],
       "url": "https://goodwillhunting.co.jp/",
       "email": "visions@goodwillhunting.co.jp",
       "telephone": "+81-70-8540-8353",
@@ -38,14 +40,126 @@
       "@type": "Service",
       "@id": "https://visions.goodwillhunting.co.jp/#service",
       "name": "VISIONS オンラインパーソナルトレーニング",
-      "alternateName": ["VISIONS オンラインパーソナル", "VISIONS"],
+      "alternateName": [
+        "VISIONS オンラインパーソナル",
+        "VISIONS"
+      ],
       "serviceType": "オンラインパーソナルトレーニング",
       "description": "予約から決済までLINEで完結するオンラインパーソナルトレーニング。1回30分・Zoomでマンツーマン。トレーナーを指名でき、初回チケット・回数券ならセッションのたびに選べる（指名料0円・月額プランは担当固定）。食事サポート付きプランあり、入会金0円、体験無料。",
       "url": "https://visions.goodwillhunting.co.jp/",
-      "provider": { "@id": "https://goodwillhunting.co.jp/#org" },
-      "areaServed": { "@type": "Country", "name": "日本" },
-      "availableChannel": { "@type": "ServiceChannel", "serviceUrl": "https://lin.ee/Q5ynBlo" },
-      "sameAs": ["https://www.instagram.com/visionsonline07/"]
+      "provider": {
+        "@id": "https://goodwillhunting.co.jp/#org"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "日本"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://lin.ee/Q5ynBlo"
+      },
+      "sameAs": [
+        "https://www.instagram.com/visionsonline07/"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "無料体験（30分）",
+          "price": "0",
+          "priceCurrency": "JPY"
+        },
+        {
+          "@type": "Offer",
+          "name": "通常セッション（1回30分・食事サポート付き）",
+          "price": "3000",
+          "priceCurrency": "JPY",
+          "description": "税込・入会金0円・プランにより異なる"
+        },
+        {
+          "@type": "Offer",
+          "name": "オープン記念価格（1回30分・食事サポート付き）",
+          "price": "1500",
+          "priceCurrency": "JPY",
+          "description": "税込・先着30名"
+        },
+        {
+          "@type": "Offer",
+          "name": "初回チケット（3回分・食事サポート付き・オープン記念価格）",
+          "price": "4500",
+          "priceCurrency": "JPY",
+          "description": "税込・先着30名"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://visions.goodwillhunting.co.jp/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "オンラインで本当に効果ありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "選んだトレーナーがLINEで継続的に伴走し、続けやすい環境をつくります。※効果には個人差があり、成果を保証するものではありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "トレーナーは毎回変えていいの？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。初回チケット・回数券は予約のたびに選べます。指名料は0円です。※月額プランは担当トレーナー固定です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "機材は必要？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不要です。スマホ1台と少しのスペースがあればOK。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "しつこい勧誘はありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ありません。まずはLINEで気軽にご相談ください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "食事はどこまで見てくれる？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "食事サポートプランで、LINEで報告→アドバイスを継続的に行います。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "料金はいくらですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "体験（30分）は無料、入会金は0円です。続ける場合は通常1回3,000円（30分・食事サポート付き・税込）。オープン記念価格として先着30名は1回1,500円、初回は3回分まとめて4,500円です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1回のセッションは何分？どうやって受けるの？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "1回30分、Zoomを使ったマンツーマンのオンラインセッションです。予約・相談・お支払いはLINEで完結します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "運営会社はどこですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "株式会社Good Will Hunting（東京都東久留米市）が運営しています。"
+          }
+        }
+      ]
     }
   ]
 }
@@ -3843,7 +3957,7 @@
             <span class="q">Q</span>オンラインで本当に効果ありますか？
           </summary>
           <p>
-            はい。選んだトレーナーがLINEで継続的に伴走します。※効果には個人差があります。
+            選んだトレーナーがLINEで継続的に伴走し、続けやすい環境をつくります。※効果には個人差があり、成果を保証するものではありません。
           </p>
         </details>
         <details>
@@ -3863,6 +3977,18 @@
         <details>
           <summary><span class="q">Q</span>食事はどこまで見てくれる？</summary>
           <p>食事サポートプランで、LINEで報告→アドバイスを継続的に行います。</p>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>料金はいくらですか？</summary>
+          <p>体験（30分）は無料、入会金は0円です。続ける場合は通常1回3,000円（30分・食事サポート付き・税込）。オープン記念価格として先着30名は1回1,500円、初回は3回分まとめて4,500円です。</p>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>1回のセッションは何分？どうやって受けるの？</summary>
+          <p>1回30分、Zoomを使ったマンツーマンのオンラインセッションです。予約・相談・お支払いはLINEで完結します。</p>
+        </details>
+        <details>
+          <summary><span class="q">Q</span>運営会社はどこですか？</summary>
+          <p>株式会社Good Will Hunting（東京都東久留米市）が運営しています。</p>
         </details>
       </div>
     </section>
